@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1A2A5E">
+  <meta name="description" content="Plantão do Saber: saúde explicada sem complicação. Notícias, ciência, medicamentos e educação em saúde.">
+  <title>Plantão do Saber | Saúde explicada sem complicação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body>
+  <header class="header">
+    <a href="#inicio" class="brand">
+      <span class="brand-symbol">P<span>⌁</span></span>
+      <span>PLANTÃO DO SABER</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Abrir menu" aria-expanded="false">
+      ☰
+    </button>
+    <nav class="navigation" id="navigation">
+      <a href="#inicio">Início</a>
+      <a href="#conteudos">Conteúdos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <span class="eyebrow">EDUCAÇÃO • CIÊNCIA • SAÚDE</span>
+      <div class="hero-logo">P<span>⌁</span></div>
+      <h1>Plantão do <span>Saber</span></h1>
+      <p class="slogan">
+        Saúde explicada sem complicação.
+      </p>
+      <p class="hero-description">
+        Informação em saúde, ciência e conhecimento
+        apresentados de maneira clara, aprofundada e responsável.
+      </p>
+      <a class="button primary"
+        href="https://www.instagram.com/plantaodosaber.ofc/"
+        target="_blank" rel="noopener noreferrer">
+        Conheça nosso Instagram ↗
+      </a>
+      <div class="hero-divider"></div>
+      <div class="pillars">
+        <span>Remédios e cuidados</span>
+        <span>Doenças e ciência</span>
+        <span>Notícias de saúde</span>
+        <span>Cérebro e hábitos</span>
+      </div>
+    </section>
+    <section class="section" id="conteudos">
+      <div class="section-heading">
+        <span class="eyebrow">NOSSO CONHECIMENTO</span>
+        <h2>Biblioteca de <span>conteúdos</span></h2>
+        <p>
+          Informação organizada para aprender, consultar e compartilhar.
+        </p>
+      </div>
+      <input
+        type="search"
+        id="searchInput"
+        class="search"
+        placeholder="Pesquisar conteúdo..."
+        aria-label="Pesquisar conteúdos">
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="Todos">Todos</button>
+        <button class="filter" data-filter="Remédios e cuidados">Remédios</button>
+        <button class="filter" data-filter="Doenças e ciência">Ciência</button>
+        <button class="filter" data-filter="Notícias de saúde">Notícias</button>
+        <button class="filter" data-filter="Cérebro e hábitos">Cérebro</button>
+      </div>
+      <div class="content-grid" id="contentGrid"></div>
+      <p class="empty-message" id="emptyMessage" hidden>
+        Nenhum conteúdo encontrado.
+      </p>
+    </section>
+    <section class="section about" id="sobre">
+      <span class="eyebrow">QUEM SOMOS</span>
+      <h2>Conhecimento que aproxima a <span>ciência das pessoas.</span></h2>
+      <p>
+        O Plantão do Saber nasceu com o propósito de tornar a
+        informação em saúde mais acessível, compreensível e confiável.
+      </p>
+      <p>
+        Por meio de conteúdos educativos, notícias narradas e
+        explicações científicas, buscamos aproximar o conhecimento
+        da realidade das pessoas.
+      </p>
+      <p>
+        Nosso compromisso é apresentar informações fundamentadas
+        em fontes oficiais, instituições de referência e pesquisas
+        científicas, respeitando a complexidade de cada assunto.
+      </p>
+      <div class="method-grid">
+        <article>
+          <span>01</span>
+          <h3>Pesquisa</h3>
+          <p>Investigação e verificação das informações.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Ciência</h3>
+          <p>Referências institucionais e estudos científicos.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Clareza</h3>
+          <p>Conhecimento explicado sem perder profundidade.</p>
+        </article>
+      </div>
+    </section>
+    <section class="contact" id="contato">
+      <span class="eyebrow">ACOMPANHE A PÁGINA</span>
+      <h2>O conhecimento continua no <span>Instagram.</span></h2>
+      <p>
+        Acompanhe nossas publicações, atualizações e conteúdos educativos.
+      </p>
+      <a class="button primary"
+        href="https://www.instagram.com/plantaodosaber.ofc/"
+        target="_blank" rel="noopener noreferrer">
+        @plantaodosaber.ofc ↗
+      </a>
+    </section>
+  </main>
+  <footer class="footer">
+    <a href="#inicio" class="footer-brand">
+      PLANTÃO DO SABER
+    </a>
+    <p>Saúde explicada sem complicação.</p>
+    <div class="footer-links">
+      <a href="https://www.gov.br/saude/pt-br" target="_blank" rel="noopener noreferrer">Ministério da Saúde</a>
+      <a href="https://www.gov.br/anvisa/pt-br" target="_blank" rel="noopener noreferrer">Anvisa</a>
+      <a href="https://portal.fiocruz.br/" target="_blank" rel="noopener noreferrer">Fiocruz</a>
+      <a href="https://www.instagram.com/plantaodosaber.ofc/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+    <p class="legal">
+      Conteúdo educativo e informativo. Não substitui consulta,
+      diagnóstico ou orientação profissional.
+    </p>
+    <p class="copyright">
+      © <span id="year"></span> Plantão do Saber. Todos os direitos reservados.
+    </p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
